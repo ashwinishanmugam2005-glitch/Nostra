@@ -3,90 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nostra - Contact Us</title>
+    <title>Nostra - Contact</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Offer Bar -->
-    <div class="offer-bar" id="offerBar">
-        <p>Sign Up and Get 20% OFF for your First Order</p>
-        <button id="closeOffer">×</button>
-    </div>
+    <nav class="navbar">
+        <h1>Nostra</h1>
 
-    <!-- Navbar -->
-    <header class="navbar">
-        <h1 class="logo">Nostra<span>.</span></h1>
-        <button class="menu-toggle" id="menuToggle">☰</button>
-
-        <nav id="navLinks">
+        <div class="nav-links">
             <a href="index.html">Home</a>
-            <a href="index.html#new-arrivals">New Arrivals</a>
+            <a href="index.html#new-arrivals">New Arrival</a>
             <a href="index.html#most-wanted">Most Wanted</a>
             <a href="collections.html">Collections</a>
-            <a class="active" href="contact.html">Contact Us</a>
-        </nav>
-    </header>
+            <a href="contact.html">Contact Us</a>
+        </div>
 
-    <!-- Contact Heading -->
-    <section class="page-heading">
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <section class="contact-section">
+
         <h1>Contact Us</h1>
         <p>We would love to hear from you!</p>
+
+        <form class="contact-form" id="contact-form">
+
+            <label>Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label>Subject</label>
+            <input type="text" id="subject" placeholder="Enter subject" required>
+
+            <label>Message</label>
+            <textarea id="message" placeholder="Enter your message" required></textarea>
+
+            <button type="submit">Submit</button>
+
+            <p id="form-message"></p>
+
+        </form>
+
     </section>
 
-<!-- Contact Section -->
-<section class="contact-section">
-
-    <form id="contactForm" class="contact-form">
-
-        <h2>Send Us a Message</h2>
-
-        <label for="name">Your Name</label>
-        <input
-            type="text"
-            id="name"
-            placeholder="Enter your name"
-            required
-        >
-
-        <label for="email">Email Address</label>
-        <input
-            type="email"
-            id="email"
-            placeholder="Enter your email"
-            required
-        >
-
-        <label for="subject">Subject</label>
-        <input
-            type="text"
-            id="subject"
-            placeholder="Enter subject"
-            required
-        >
-
-        <label for="message">Message</label>
-        <textarea
-            id="message"
-            rows="5"
-            placeholder="Enter your message"
-            required
-        ></textarea>
-
-        <button type="submit" class="btn">
-            Send Message
-        </button>
-
-        <p id="formMessage"></p>
-
-    </form>
-
-</section>
-
-    <!-- Footer -->
     <footer>
-        <h2>Nostra.</h2>
-        <p>Find Your Style. Make It Yours.</p>
+        <h2>Nostra</h2>
+        <p>Style is a way to say who you are.</p>
         <p>© 2026 Nostra. All Rights Reserved.</p>
     </footer>
 
