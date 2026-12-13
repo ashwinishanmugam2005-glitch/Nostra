@@ -8,143 +8,110 @@
 </head>
 <body>
 
-    <!-- Offer Bar -->
-    <div class="offer-bar" id="offerBar">
-        <p>Sign Up and Get 20% OFF for your First Order</p>
-        <button id="closeOffer">×</button>
-    </div>
+    <nav class="navbar">
+        <h1>Nostra</h1>
 
-    <!-- Navbar -->
-    <header class="navbar">
-        <h1 class="logo">Nostra<span>.</span></h1>
-
-        <button class="menu-toggle" id="menuToggle">☰</button>
-
-        <nav id="navLinks">
-            <a class="active" href="index.html">Home</a>
-            <a href="#new-arrivals">New Arrivals</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#new-arrivals">New Arrival</a>
             <a href="#most-wanted">Most Wanted</a>
             <a href="collections.html">Collections</a>
             <a href="contact.html">Contact Us</a>
-        </nav>
-    </header>
+        </div>
 
-    <!-- Hero Section -->
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+
     <section class="hero">
         <div class="hero-content">
-            <h1>Level Up Your Style With Our Summer Collections</h1>
-            <p>
-                Discover the latest fashion trends and upgrade
-                your wardrobe with our exclusive collections.
-            </p>
-            <a href="collections.html" class="btn">Shop Now →</a>
-        </div>
-
-        <div class="hero-image">
-            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900"
-                 alt="Summer Fashion">
+            <h1>Level Up Your Style</h1>
+            <p>Discover the latest fashion collections</p>
+            <a href="collections.html" class="shop-btn">Shop Now</a>
         </div>
     </section>
 
-    <!-- Brands -->
-    <section class="brands section">
-        <h2>Popular Brands</h2>
+    <section class="brands">
+        <h2>Brands</h2>
         <div class="brand-list">
-            <span>Puma</span>
-            <span>Adidas</span>
-            <span>Nike</span>
-            <span>Levi's</span>
-            <span>Reebok</span>
-            <span>Zara</span>
+            <h2>Nike</h2>
+            <h2>Puma</h2>
+            <h2>Adidas</h2>
+            <h2>Zara</h2>
+            <h2>H&M</h2>
         </div>
     </section>
 
-    <!-- New Arrivals -->
-    <section class="section" id="new-arrivals">
-        <div class="section-heading">
-            <h2>New Arrivals</h2>
-            <a href="collections.html">View All →</a>
-        </div>
+    <section id="new-arrivals" class="product-section">
+        <h2>New Arrivals</h2>
 
-        <div class="product-grid">
+        <div class="product-container">
 
             <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600" alt="Sneakers">
-                <h3>Red Sneakers</h3>
-                <p>₹2,499</p>
-            </div>
-
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600" alt="T-shirt">
-                <h3>White T-Shirt</h3>
-                <p>₹899</p>
-            </div>
-
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600" alt="Bag">
-                <h3>Fashion Handbag</h3>
-                <p>₹1,799</p>
-            </div>
-
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600" alt="Jeans">
-                <h3>Denim Jeans</h3>
-                <p>₹1,499</p>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Most Wanted -->
-    <section class="section soft-section" id="most-wanted">
-        <div class="section-heading">
-            <h2>Most Wanted</h2>
-            <a href="collections.html">View All →</a>
-        </div>
-
-        <div class="product-grid">
-
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600" alt="Fashion Outfit">
-                <h3>Fashion Outfit</h3>
-                <p>₹2,199</p>
-            </div>
-
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600" alt="Sunglasses">
-                <h3>Sun Glasses</h3>
+                <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=500" alt="Jeans">
+                <h3>Blue Jeans</h3>
                 <p>₹999</p>
             </div>
 
             <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Watch">
-                <h3>Classic Watch</h3>
-                <p>₹1,899</p>
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500" alt="T-shirt">
+                <h3>White T-Shirt</h3>
+                <p>₹599</p>
             </div>
 
             <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600" alt="Shoes">
-                <h3>Comfort Shoes</h3>
-                <p>₹2,299</p>
+                <img src="https://images.unsplash.com/photo-1544441893-675973e31985?w=500" alt="Jacket">
+                <h3>Casual Jacket</h3>
+                <p>₹1499</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500" alt="Fashion Wear">
+                <h3>Fashion Wear</h3>
+                <p>₹899</p>
             </div>
 
         </div>
     </section>
 
-    <!-- Explore Collections -->
-    <section class="section explore">
-        <h2>Explore Our Collections</h2>
-        <p>Find your favourite fashion styles in one place.</p>
-        <a href="collections.html" class="btn">Explore Now →</a>
+    <section id="most-wanted" class="product-section">
+        <h2>Most Wanted</h2>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500" alt="Jacket">
+                <h3>Leather Jacket</h3>
+                <p>₹1999</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=500" alt="Dress">
+                <h3>Women's Fashion</h3>
+                <p>₹1299</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=500" alt="Shirt">
+                <h3>Casual Shirt</h3>
+                <p>₹799</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500" alt="Outfit">
+                <h3>Modern Outfit</h3>
+                <p>₹1599</p>
+            </div>
+
+        </div>
     </section>
 
-    <!-- Footer -->
     <footer>
-        <h2>Nostra.</h2>
-        <p>Find Your Style. Make It Yours.</p>
+        <h2>Nostra</h2>
+        <p>Style is a way to say who you are.</p>
         <p>© 2026 Nostra. All Rights Reserved.</p>
     </footer>
 
     <script src="script.js"></script>
 </body>
 </html>
+
