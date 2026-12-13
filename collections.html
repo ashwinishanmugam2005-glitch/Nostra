@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra - Collections</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Offer Bar -->
+    <div class="offer-bar" id="offerBar">
+        <p>Sign Up and Get 20% OFF for your First Order</p>
+        <button id="closeOffer">×</button>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <h1 class="logo">Nostra<span>.</span></h1>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <nav id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="index.html#new-arrivals">New Arrivals</a>
+            <a href="index.html#most-wanted">Most Wanted</a>
+            <a class="active" href="collections.html">Collections</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <!-- Page Heading -->
+    <section class="page-heading">
+        <h1>Our Collections</h1>
+        <p>Explore our latest fashion collections</p>
+    </section>
+
+    <!-- Collections -->
+    <section class="section">
+
+        <h2>All Products</h2>
+
+      <!-- Search -->
+<div class="search-box">
+    <input
+        type="search"
+        id="searchInput"
+        placeholder="Search products..."
+    >
+</div>
+
+<!-- Category Filter -->
+<div class="category-filter">
+
+    <h3>Filter by Category</h3>
+
+    <div class="filter-options">
+
+        <label>
+            <input type="checkbox" class="category-checkbox" value="men">
+            Men
+        </label>
+
+        <label>
+            <input type="checkbox" class="category-checkbox" value="women">
+            Women
+        </label>
+
+        <label>
+            <input type="checkbox" class="category-checkbox" value="accessories">
+            Accessories
+        </label>
+
+        <label>
+            <input type="checkbox" class="category-checkbox" value="shoes">
+            Shoes
+        </label>
+
+    </div>
+
+</div>
+
+        <!-- Product List -->
+        <div class="product-grid" id="productGrid">
+
+            <div class="product-card" data-category="footwear">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600" alt="Red Sneakers">
+                <h3>Red Sneakers</h3>
+                <p>₹2,499</p>
+            </div>
+
+            <div class="product-card" data-category="men">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600" alt="White T-Shirt">
+                <h3>White T-Shirt</h3>
+                <p>₹899</p>
+            </div>
+
+            <div class="product-card" data-category="accessories">
+                <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600" alt="Handbag">
+                <h3>Fashion Handbag</h3>
+                <p>₹1,799</p>
+            </div>
+
+            <div class="product-card" data-category="women">
+                <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600" alt="Denim Jeans">
+                <h3>Denim Jeans</h3>
+                <p>₹1,499</p>
+            </div>
+
+            <div class="product-card" data-category="women">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600" alt="Fashion Outfit">
+                <h3>Fashion Outfit</h3>
+                <p>₹2,199</p>
+            </div>
+
+            <div class="product-card" data-category="accessories">
+                <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600" alt="Sunglasses">
+                <h3>Sun Glasses</h3>
+                <p>₹999</p>
+            </div>
+
+            <div class="product-card" data-category="accessories">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Watch">
+                <h3>Classic Watch</h3>
+                <p>₹1,899</p>
+            </div>
+
+            <div class="product-card" data-category="footwear">
+                <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600" alt="Shoes">
+                <h3>Comfort Shoes</h3>
+                <p>₹2,299</p>
+            </div>
+
+        </div>
+
+        <p id="noResults" class="no-results" hidden>
+            No products found!
+        </p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>Nostra.</h2>
+        <p>Find Your Style. Make It Yours.</p>
+        <p>© 2026 Nostra. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

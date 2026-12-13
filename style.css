@@ -1,0 +1,422 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #171717;
+    background: white;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input, select, textarea {
+    font-family: inherit;
+}
+
+/* OFFER BAR */
+
+.offer-bar {
+    background: #171717;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 13px;
+    position: relative;
+}
+
+.offer-bar button {
+    position: absolute;
+    right: 20px;
+    top: 5px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 6%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #8dbd3e;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar nav a {
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    color: #8dbd3e;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 60px 7%;
+    background: #f4f4f2;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 15px;
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.btn {
+    display: inline-block;
+    background: #171717;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #8dbd3e;
+    color: #171717;
+}
+
+/* COMMON SECTION */
+
+.section {
+    padding: 60px 7%;
+}
+
+.section h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    margin-bottom: 0;
+}
+
+.section-heading a {
+    font-size: 13px;
+    border-bottom: 1px solid;
+    padding-bottom: 4px;
+}
+
+/* BRANDS */
+
+.brands {
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+
+.brand-list {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    font-size: 20px;
+    font-weight: bold;
+    color: #777;
+}
+
+/* PRODUCT GRID */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    overflow: hidden;
+    min-width: 0;
+}
+
+.product-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+.product-card img:hover {
+    transform: scale(1.04);
+}
+
+.product-card h3 {
+    font-size: 15px;
+    margin-top: 12px;
+}
+
+.product-card p {
+    color: #777;
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+.soft-section {
+    background: #f6f6f4;
+}
+
+/* EXPLORE SECTION */
+
+.explore {
+    background: #f1f1ec;
+    text-align: center;
+}
+
+.explore p {
+    margin: 15px 0 25px;
+    color: #777;
+}
+
+/* COLLECTION PAGE */
+
+.page-heading {
+    text-align: center;
+    background: #f4f4f2;
+    padding: 65px 20px;
+}
+
+.page-heading h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.page-heading p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* SEARCH AND FILTER */
+
+.search-filter {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.search-filter input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+}
+
+.search-filter select {
+    padding: 14px;
+    border: 1px solid #ccc;
+    background: white;
+    min-width: 190px;
+    outline: none;
+}
+
+.search-filter input:focus,
+.search-filter select:focus {
+    border-color: #8dbd3e;
+}
+
+.no-results {
+    text-align: center;
+    padding: 30px;
+    color: #777;
+    background: #f6f6f4;
+    margin-top: 20px;
+}
+
+/* CONTACT PAGE */
+
+.contact-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    background: #f8f8f6;
+}
+
+.contact-form {
+    width: 100%;
+    max-width: 600px;
+    background: white;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+.contact-form h2 {
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.contact-form label {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 13px;
+    margin-bottom: 18px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 13px;
+    width: 100%;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #8dbd3e;
+}
+
+.contact-form button {
+    align-self: flex-start;
+}
+
+#formMessage {
+    color: #557b1e;
+    font-size: 13px;
+    margin-top: 12px;
+}
+/* SEARCH BOX */
+
+.search-box {
+    margin-bottom: 25px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    outline: none;
+    font-size: 15px;
+}
+
+/* CATEGORY FILTER */
+
+.category-filter {
+    margin-bottom: 30px;
+}
+
+.category-filter h3 {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.filter-options {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.filter-options label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.filter-options input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #171717;
+    cursor: pointer;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .filter-options {
+        gap: 15px;
+    }
+}
+/* MOBILE RESPONSIVE */
+
+@media screen and (max-width: 600px) {
+    .contact-section {
+        padding: 35px 15px;
+    }
+
+    .contact-form {
+        padding: 22px;
+    }
+}

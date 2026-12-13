@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra - Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Offer Bar -->
+    <div class="offer-bar" id="offerBar">
+        <p>Sign Up and Get 20% OFF for your First Order</p>
+        <button id="closeOffer">×</button>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <h1 class="logo">Nostra<span>.</span></h1>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <nav id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="index.html#new-arrivals">New Arrivals</a>
+            <a href="index.html#most-wanted">Most Wanted</a>
+            <a href="collections.html">Collections</a>
+            <a class="active" href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <!-- Contact Heading -->
+    <section class="page-heading">
+        <h1>Contact Us</h1>
+        <p>We would love to hear from you!</p>
+    </section>
+
+<!-- Contact Section -->
+<section class="contact-section">
+
+    <form id="contactForm" class="contact-form">
+
+        <h2>Send Us a Message</h2>
+
+        <label for="name">Your Name</label>
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter your name"
+            required
+        >
+
+        <label for="email">Email Address</label>
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+            required
+        >
+
+        <label for="subject">Subject</label>
+        <input
+            type="text"
+            id="subject"
+            placeholder="Enter subject"
+            required
+        >
+
+        <label for="message">Message</label>
+        <textarea
+            id="message"
+            rows="5"
+            placeholder="Enter your message"
+            required
+        ></textarea>
+
+        <button type="submit" class="btn">
+            Send Message
+        </button>
+
+        <p id="formMessage"></p>
+
+    </form>
+
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>Nostra.</h2>
+        <p>Find Your Style. Make It Yours.</p>
+        <p>© 2026 Nostra. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
