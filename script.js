@@ -1,123 +1,61 @@
-/* MOBILE NAVIGATION */
 
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
+function toggleMenu() {
+    const menu = document.querySelector(".nav-links");
+    menu.classList.toggle("active");
+}
 
-if (menuToggle && navLinks) {
+const categoryCheckboxes = document.querySelectorAll(".category-filter");
+const searchInput = document.getElementById("search-input");
+const products = document.querySelectorAll("#collection-container .product-card");
+const noProducts = document.getElementById("no-products");
 
-    menuToggle.addEventListener("click", function() {
+function filterProducts() {
 
-        navLinks.classList.toggle("open");
+    const selectedCategories = Array.from(categoryCheckboxes)
+        .filter(function(checkbox) {
+            return checkbox.checked;
+        })
+        .map(function(checkbox) {
+            return checkbox.value;
+        });
 
-        if (navLinks.classList.contains("open")) {
-            menuToggle.innerHTML = "✕";
+    const searchValue = searchInput ? searchInput.value.toLowerCase().trim() : "";
+
+    let visibleCount = 0;
+
+    products.forEach(function(product) {
+
+        const category = product.dataset.category;
+        const productName = product.querySelector("h3").textContent.toLowerCase();
+
+        const categoryMatch = selectedCategories.length === 0 ||
+            selectedCategories.includes(category);
+
+        const searchMatch = productName.includes(searchValue);
+
+        if (categoryMatch && searchMatch) {
+            product.style.display = "";
+            visibleCount++;
         } else {
-            menuToggle.innerHTML = "☰";
+            product.style.display = "none";
         }
 
     });
 
-    // Close menu after clicking a link
-    navLinks.querySelectorAll("a").forEach(function(link) {
-
-        link.addEventListener("click", function() {
-            navLinks.classList.remove("open");
-            menuToggle.innerHTML = "☰";
-        });
-
-    });
-}
-
-
-/* CLOSE OFFER BAR */
-
-const closeOffer = document.getElementById("closeOffer");
-
-if (closeOffer) {
-
-    closeOffer.addEventListener("click", function() {
-
-        const offerBar = document.getElementById("offerBar");
-
-        if (offerBar) {
-            offerBar.style.display = "none";
-        }
-
-    });
-}
-
-/* COLLECTION SEARCH AND CATEGORY FILTER */
-
-const searchInput = document.getElementById("searchInput");
-
-const categoryCheckboxes = document.querySelectorAll(
-    ".category-checkbox"
-);
-
-const productGrid = document.getElementById("productGrid");
-
-const noResults = document.getElementById("noResults");
-
-if (searchInput && productGrid) {
-
-    const products = productGrid.querySelectorAll(".product-card");
-
-    function filterProducts() {
-
-        const searchValue = searchInput.value
-            .toLowerCase()
-            .trim();
-
-        const selectedCategories = Array.from(categoryCheckboxes)
-            .filter(checkbox => checkbox.checked)
-            .map(checkbox => checkbox.value);
-
-        let visibleCount = 0;
-
-        products.forEach(product => {
-
-            const productName = product.querySelector("h3")
-                .textContent.toLowerCase();
-
-            const productCategory = product.dataset.category;
-
-            const matchesSearch = productName.includes(searchValue);
-
-            const matchesCategory =
-                selectedCategories.length === 0 ||
-                selectedCategories.includes(productCategory);
-
-            if (matchesSearch && matchesCategory) {
-
-                product.style.display = "block";
-                visibleCount++;
-
-            } else {
-
-                product.style.display = "none";
-
-            }
-
-        });
-
-        if (noResults) {
-            noResults.hidden = visibleCount > 0;
-        }
-
+    if (noProducts) {
+        noProducts.style.display = visibleCount === 0 ? "block" : "none";
     }
-
-    searchInput.addEventListener("input", filterProducts);
-
-    categoryCheckboxes.forEach(checkbox => {
-        checkbox.addEventListener("change", filterProducts);
-    });
-
 }
 
+categoryCheckboxes.forEach(function(checkbox) {
+    checkbox.addEventListener("change", filterProducts);
+});
 
-/* CONTACT FORM */
+if (searchInput) {
+    searchInput.addEventListener("input", filterProducts);
+}
 
-const contactForm = document.getElementById("contactForm");
+const contactForm = document.getElementById("contact-form");
 
 if (contactForm) {
 
@@ -125,17 +63,8 @@ if (contactForm) {
 
         event.preventDefault();
 
-        if (!contactForm.checkValidity()) {
-            contactForm.reportValidity();
-            return;
-        }
-
-        const name = document.getElementById("name").value;
-
-        const formMessage = document.getElementById("formMessage");
-
-        formMessage.textContent =
-            "Thank you " + name + "! Your message has been submitted successfully in this demo.";
+        document.getElementById("form-message").textContent =
+            "Thank you! Your message has been submitted.";
 
         contactForm.reset();
 
