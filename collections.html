@@ -8,140 +8,141 @@
 </head>
 <body>
 
-    <!-- Offer Bar -->
-    <div class="offer-bar" id="offerBar">
-        <p>Sign Up and Get 20% OFF for your First Order</p>
-        <button id="closeOffer">×</button>
-    </div>
+    <nav class="navbar">
+        <h1>Nostra</h1>
 
-    <!-- Navbar -->
-    <header class="navbar">
-        <h1 class="logo">Nostra<span>.</span></h1>
-        <button class="menu-toggle" id="menuToggle">☰</button>
-
-        <nav id="navLinks">
+        <div class="nav-links">
             <a href="index.html">Home</a>
-            <a href="index.html#new-arrivals">New Arrivals</a>
+            <a href="index.html#new-arrivals">New Arrival</a>
             <a href="index.html#most-wanted">Most Wanted</a>
-            <a class="active" href="collections.html">Collections</a>
+            <a href="collections.html">Collections</a>
             <a href="contact.html">Contact Us</a>
-        </nav>
-    </header>
+        </div>
 
-    <!-- Page Heading -->
-    <section class="page-heading">
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <section class="collection-page">
         <h1>Our Collections</h1>
-        <p>Explore our latest fashion collections</p>
-    </section>
 
-    <!-- Collections -->
-    <section class="section">
+        <div class="collection-layout">
 
-        <h2>All Products</h2>
+            <aside class="filter-section">
 
-      <!-- Search -->
-<div class="search-box">
-    <input
-        type="search"
-        id="searchInput"
-        placeholder="Search products..."
-    >
-</div>
+                <h2>Filter by Categories</h2>
 
-<!-- Category Filter -->
-<div class="category-filter">
+                <label>
+                    <input type="checkbox" class="category-filter" value="Men">
+                    Men
+                </label>
 
-    <h3>Filter by Category</h3>
+                <label>
+                    <input type="checkbox" class="category-filter" value="Women">
+                    Women
+                </label>
 
-    <div class="filter-options">
+                <label>
+                    <input type="checkbox" class="category-filter" value="Kids">
+                    Kids
+                </label>
 
-        <label>
-            <input type="checkbox" class="category-checkbox" value="men">
-            Men
-        </label>
+                <label>
+                    <input type="checkbox" class="category-filter" value="Accessories">
+                    Accessories
+                </label>
 
-        <label>
-            <input type="checkbox" class="category-checkbox" value="women">
-            Women
-        </label>
+            </aside>
 
-        <label>
-            <input type="checkbox" class="category-checkbox" value="accessories">
-            Accessories
-        </label>
+            <div class="collection-products">
 
-        <label>
-            <input type="checkbox" class="category-checkbox" value="shoes">
-            Shoes
-        </label>
+                <input type="text" id="search-input" placeholder="Search products...">
 
-    </div>
+                <div class="product-container" id="collection-container">
 
-</div>
+                    <div class="product-card" data-category="Men">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500" alt="Men T-Shirt">
+                        <h3>Men T-Shirt</h3>
+                        <p>₹599</p>
+                    </div>
 
-        <!-- Product List -->
-        <div class="product-grid" id="productGrid">
+                    <div class="product-card" data-category="Women">
+                        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=500" alt="Women Dress">
+                        <h3>Women Dress</h3>
+                        <p>₹1299</p>
+                    </div>
 
-            <div class="product-card" data-category="footwear">
-                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600" alt="Red Sneakers">
-                <h3>Red Sneakers</h3>
-                <p>₹2,499</p>
-            </div>
+                    <div class="product-card" data-category="Kids">
+                        <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=500" alt="Kids Wear">
+                        <h3>Kids Wear</h3>
+                        <p>₹499</p>
+                    </div>
 
-            <div class="product-card" data-category="men">
-                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600" alt="White T-Shirt">
-                <h3>White T-Shirt</h3>
-                <p>₹899</p>
-            </div>
+                    <div class="product-card" data-category="Accessories">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Watch">
+                        <h3>Watch</h3>
+                        <p>₹999</p>
+                    </div>
 
-            <div class="product-card" data-category="accessories">
-                <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600" alt="Handbag">
-                <h3>Fashion Handbag</h3>
-                <p>₹1,799</p>
-            </div>
+                    <div class="product-card" data-category="Men">
+                        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=500" alt="Men Shirt">
+                        <h3>Men Shirt</h3>
+                        <p>₹899</p>
+                    </div>
 
-            <div class="product-card" data-category="women">
-                <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600" alt="Denim Jeans">
-                <h3>Denim Jeans</h3>
-                <p>₹1,499</p>
-            </div>
+                    <div class="product-card" data-category="Women">
+                        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=500" alt="Women Outfit">
+                        <h3>Women Outfit</h3>
+                        <p>₹1499</p>
+                    </div>
 
-            <div class="product-card" data-category="women">
-                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600" alt="Fashion Outfit">
-                <h3>Fashion Outfit</h3>
-                <p>₹2,199</p>
-            </div>
+                    <div class="product-card" data-category="Kids">
+                        <img src="https://images.unsplash.com/photo-1503919005314-30d93d07d823?w=500" alt="Kids Dress">
+                        <h3>Kids Dress</h3>
+                        <p>₹699</p>
+                    </div>
 
-            <div class="product-card" data-category="accessories">
-                <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600" alt="Sunglasses">
-                <h3>Sun Glasses</h3>
-                <p>₹999</p>
-            </div>
+                    <div class="product-card" data-category="Accessories">
+                        <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500" alt="Handbag">
+                        <h3>Handbag</h3>
+                        <p>₹1199</p>
+                    </div>
 
-            <div class="product-card" data-category="accessories">
-                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Watch">
-                <h3>Classic Watch</h3>
-                <p>₹1,899</p>
-            </div>
+                    <div class="product-card" data-category="Men">
+                        <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=500" alt="Men Casual">
+                        <h3>Men Casual Wear</h3>
+                        <p>₹799</p>
+                    </div>
 
-            <div class="product-card" data-category="footwear">
-                <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600" alt="Shoes">
-                <h3>Comfort Shoes</h3>
-                <p>₹2,299</p>
+                    <div class="product-card" data-category="Women">
+                        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500" alt="Women Fashion">
+                        <h3>Women Fashion</h3>
+                        <p>₹999</p>
+                    </div>
+
+                    <div class="product-card" data-category="Accessories">
+                        <img src="https://images.unsplash.com/photo-1509695507497-903c140c43b0?w=500" alt="Sunglasses">
+                        <h3>Sunglasses</h3>
+                        <p>₹499</p>
+                    </div>
+
+                    <div class="product-card" data-category="Kids">
+                        <img src="https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?w=500" alt="Kids Clothing">
+                        <h3>Kids Clothing</h3>
+                        <p>₹599</p>
+                    </div>
+
+                </div>
+
+                <p id="no-products" class="no-products">No products found.</p>
+
             </div>
 
         </div>
-
-        <p id="noResults" class="no-results" hidden>
-            No products found!
-        </p>
-
     </section>
 
-    <!-- Footer -->
     <footer>
-        <h2>Nostra.</h2>
-        <p>Find Your Style. Make It Yours.</p>
+        <h2>Nostra</h2>
+        <p>Style is a way to say who you are.</p>
         <p>© 2026 Nostra. All Rights Reserved.</p>
     </footer>
 
